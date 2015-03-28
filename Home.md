@@ -4,7 +4,12 @@ This program is a web application for filling scuba cylinders with various gases
 
 ## Use Cases and Requirements
 
+## System preconditions
+The application is designed to be executed as web application within an JEE 7 environment. Following tooling and standards will be used:
+
+* Debian based Operating System (Raspbian)
+* Oracle Java 8.0 runtime environment
+* Full JEE7 compliant Application server (JBoss 8.1)
+* Google Web Toolkit as user front-end technology.
 
 ## Architecture
-The application is designed 
-
