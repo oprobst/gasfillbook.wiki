@@ -37,5 +37,5 @@ The application is designed to be executed as web application within an JEE 7 en
 
 Here is a first scribble of the user front end:
 
-![](ttps://github.com/oprobst/gasfillbook/blob/master/src/main/docu/First-Scribble-front-end.png)
+![](https://github.com/oprobst/gasfillbook/blob/master/src/main/docu/First-Scribble-front-end.png)
  
