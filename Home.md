@@ -27,7 +27,7 @@ The application is designed to be executed as web application within an JEE 7 en
 
 * Debian based Operating System (Raspbian)
 * Oracle Java 8.0 runtime environment
-* Full JEE7 compliant Application server (JBoss 8.1)
+* Full JEE7 compliant Application server (JBoss 8.2)
 * Google Web Toolkit as user front-end technology
 * Build system is maven (3.2) based
 
